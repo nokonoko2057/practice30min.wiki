@@ -6,5 +6,9 @@ Welcome to the practice30min wiki!
  - [nippoly](https://nippoly.github.io/)
 
 memo
- - gitignoreを反映させる
+### gitignoreを反映させる
    `git rm -r --cached .`
+
+### synxを導入する
+- [ニコニコ漫画アプリの中身、全部見せます！　〜iOSアプリ開発事例のご紹介〜 - Qiita](https://qiita.com/gomi_ningen/items/21089658b4b024ab21d3)
+- [cocoapods使用環境でsynxすると動かなくなる - Qiita](https://qiita.com/roana0229/items/171e075123c8433b4ba9)
